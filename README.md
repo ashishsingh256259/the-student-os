@@ -1,2 +1,2 @@
-# the-student-os
-All-in-one student workspace for college, career, resume building and free learning resources.
+# The Student OS V9
+Four essentials: semester, resume, career, resources. Up to three rule-based priorities, focused subpages, local backups. Previous data preserved.

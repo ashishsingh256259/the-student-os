@@ -1,0 +1,26 @@
+THE STUDENT OS | 24 PRACTICAL AI PROMPTS
+Use only non-confidential input; verify output and citations. Replace bracketed placeholders.
+01. Study plan: Create a 7-day plan for [syllabus] and [hours/day]. Prioritize weak topics and include retrieval practice.
+02. Tutor: Teach [topic] using one analogy and one worked example. Ask me to explain it back.
+03. Viva: Ask one viva question at a time on [unit]. Wait for my answer and explain corrections.
+04. Flashcards: Turn [notes] into question-answer flashcards. Mark uncertain facts.
+05. Exam practice: Build a practice paper from [syllabus]. Provide a separate rubric, not predictions of the actual exam.
+06. Debug: Explain [error] using my minimal reproducible example. Suggest one test before a fix.
+07. DSA: Explain brute force and optimized solutions for [problem], complexity, dry run and edge cases.
+08. Code review: Review [code] for correctness, input handling and maintainability. Do not rewrite until explaining issues.
+09. Project scope: Turn [idea] into a 7-day MVP with acceptance criteria and explicit out-of-scope features.
+10. Test design: Generate normal, boundary and invalid-input cases for [function]. Include expected outputs.
+11. Git help: Explain safe Git commands for [scenario]. Warn before destructive commands.
+12. README: Draft a README using only [verified project facts]. Mark missing evidence.
+13. Resume: Improve [bullet] without inventing numbers or experience.
+14. Job fit: Compare [requirements] with [skills]. Separate demonstrated skills from learning goals.
+15. Interview: Ask questions for [role] one at a time and provide evidence-based feedback.
+16. HR intro: Help me craft a 30-second introduction using [actual experience].
+17. SQL: Explain this query [query] on a tiny synthetic dataset. Show expected rows.
+18. ML evaluation: Review [model plan] for leakage, baselines, metrics and limitations.
+19. Data cleaning: Propose checks for missing, duplicate and invalid rows in [schema].
+20. UI review: Assess [design description] for keyboard use, contrast, mobile and error states.
+21. Research: Outline what to verify in primary sources for [topic]. Do not fabricate citations.
+22. English practice: Simulate a professional conversation about [topic]; explain corrections.
+23. Weekly review: Summarize [completed work] and recommend three realistic next steps.
+24. Learning gaps: Quiz me on [skill]. Identify gaps and suggest a small project to practice them.

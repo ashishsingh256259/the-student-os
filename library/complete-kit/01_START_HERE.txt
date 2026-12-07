@@ -1,0 +1,9 @@
+THE STUDENT OS | RESOURCE VAULT V3
+Create. Learn. Upgrade.
+
+Start with 02_Project_Playbook.pdf. Pick ONE project aligned with your target role.
+The eight numbered starter code files are deliberately small, runnable examples, not complete production apps. Extend them using the milestones in the playbook. All data is fictional/synthetic. Never present examples as work you have independently completed.
+
+Python: install Python 3, then run python filename.py (or python3 filename.py). Java: javac StudentGrades.java CampusRoutes.java, then java StudentGrades / java CampusRoutes. Web: download the HTML file and open it locally in a browser. SQL: use SQLite's command line or DB Browser for SQLite and run the script in a new empty database.
+
+Use the interview workbook and GitHub checklist before applying. Keep your student data private. Existing Internship Starter Kit V2 is separate. For actual deadlines, eligibility and fees, check the relevant official source.

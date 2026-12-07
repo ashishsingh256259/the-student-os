@@ -1,0 +1,12 @@
+THE STUDENT OS — INTERNSHIP STARTER KIT V2.0 | CAREER LAB
+Free student resource | @the.student.os
+
+START IN 5 MINUTES
+1. Extract the entire ZIP into a folder. Open 06_Career_OS.html in Chrome, Edge or Firefox (no sign-in, internet or install required). Select a target role and daily time budget; complete the 30-day action plan and keep a record of evidence.
+2. Read 07_Execution_Field_Guide.pdf for domain-specific project challenges, a job-description matching method, interview practice, and a weekly review.
+3. Keep 01_Internship_Playbook.pdf as your foundational guide (V1 content retained: 20 project ideas, 50 interview questions and 15 AI prompts).
+4. Use 02_Editable_Fresher_Resume.docx, 03_Application_and_Action_Tracker.xlsx, 04_GitHub_Starter_Pack.md and 05_Recruiter_Outreach_Templates.txt as needed. The Excel tracker and browser tracker are independent; choose one for your daily records.
+5. Browser data stays in local storage when available. Export a JSON backup periodically; import it on the same or another browser. Do not include secrets or sensitive identity details. The dashboard is a local file, not an online service.
+
+No live vacancies, professional credential, automated ATS scoring or placement guarantee. Check employer identity and eligibility before applying. Never invent experience or metrics. Share the kit freely as-is.
+Create. Learn. Upgrade.

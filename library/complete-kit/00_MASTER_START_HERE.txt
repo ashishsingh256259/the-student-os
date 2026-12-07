@@ -1,0 +1,16 @@
+THE STUDENT OS | COMPLETE RESOURCE KIT
+Create. Learn. Upgrade.
+
+START HERE: Pick your immediate goal. You do not need to finish the whole kit.
+1. Need an internship? Open 01 Start Here / 01_Internship_Playbook.pdf, then 04 Editable Trackers / 02_Editable_Fresher_Resume.docx.
+2. Need a project? Open 01 Start Here / 02_Project_Playbook.pdf; choose one starter in 02 Project Starter Code, then use the Git and Testing Field Guide in 05 Essential Student Guides.
+3. Need coding or interview practice? Open 03 Career and Coding Practice / 17_Interview_and_DSA_Practice.pdf, then use the Aptitude and HR Practice guide.
+4. Exams or assignments coming? Read College Success and use 04 Editable Trackers / 16_College_Study_Planner.csv.
+5. Learning a new topic? Use the learning links in 05 Essential Student Guides.
+
+The live student workspace: https://the-student-os-seven.vercel.app/
+Career plan: https://the-student-os-seven.vercel.app/#career/setup
+Resume: https://the-student-os-seven.vercel.app/#apply/resume
+Semester planner: https://the-student-os-seven.vercel.app/#tools/semester
+
+Make a private copy of editable files. Download HTML and open locally in a browser; do not expect Drive preview to run scripts. Starter projects are examples, not finished portfolio work. Build your own features and document actual results. Never upload private records or credentials. Browser progress is local; export backups before changing devices. Course, certification, and platform terms may change.

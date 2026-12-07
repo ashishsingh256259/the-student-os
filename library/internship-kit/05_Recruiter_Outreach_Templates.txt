@@ -1,0 +1,26 @@
+THE STUDENT OS | RECRUITER OUTREACH
+Replace placeholders; personalize each message. Do not mass-send.
+
+1. LINKEDIN CONNECTION
+Hi [Name], I’m a [degree/year] student interested in [role/domain]. I noticed your work on [specific team/project]. I’d love to connect and learn more about the skills your team values. Thank you!
+
+2. COLD EMAIL
+Subject: Internship inquiry — [Role] | [Name]
+Hi [Name],
+I’m a [degree/year] student with hands-on experience in [skills]. I built [project] to solve [problem]; here is the demo: [link]. I’m interested in [specific role/team] because [reason]. If there is a suitable internship opening, I would appreciate the opportunity to apply.
+Resume: [link or attachment]
+GitHub: [link]
+Thank you for your time,
+[Name]
+
+3. APPLICATION FOLLOW-UP (after 5–7 business days if appropriate)
+Hi [Name], I applied for [role] on [date] and wanted to follow up politely. I remain interested and would be happy to provide further information. Thank you for considering my application.
+
+4. REFERRAL REQUEST (only when appropriate)
+Hi [Name], I found [role/link] at your company and believe my [specific skills/project] match the requirements. If you feel my profile is suitable, would you be comfortable advising me on the application process or considering a referral? No worries if not. Thank you!
+
+5. INTERVIEW THANK-YOU
+Hi [Name], thank you for discussing [role] with me today. I enjoyed learning about [specific topic]. The conversation strengthened my interest in [team/work]. Please let me know if you need any further information.
+
+6. ASK A PEER FOR FEEDBACK
+Hey [Name], could you try running my [project] using its README and tell me where you get stuck? I’d appreciate one suggestion about usability and one about code or documentation.

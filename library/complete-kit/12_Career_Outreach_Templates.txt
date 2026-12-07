@@ -1,0 +1,19 @@
+THE STUDENT OS | CAREER COMMUNICATION PACK
+
+1. INTERNSHIP EMAIL
+Subject: Internship inquiry - [Role] | [Name]
+Hello [Name], I am a [degree/year] student learning [skills]. I built [project] to solve [problem] and can demonstrate [actual contribution]. I am interested in [role] because [specific reason]. Would you be open to reviewing my portfolio [link]? Thank you for your time.
+
+2. LINKEDIN CONNECTION
+Hi [Name], I am exploring [domain] and found your work on [specific topic] useful. I'd appreciate connecting and learning from your experience. Thank you!
+
+3. FOLLOW-UP (once, after a reasonable interval)
+Hello [Name], I wanted to follow up on my application for [role] submitted on [date]. I remain interested and can share [relevant evidence] if helpful. Thank you for considering my application.
+
+4. PROJECT FEEDBACK REQUEST
+Hi [Name], I built a small [project] and am improving [feature]. Would you be willing to give feedback on [one precise question]? Demo: [link]. No pressure if you are busy.
+
+5. INTERVIEW INTRODUCTION
+I'm [Name], a [year] student at [college]. My focus is [domain]. In [project], I implemented [actual feature] and tested [actual scenario]. I am currently learning [skill] and looking to contribute in [role].
+
+Never claim fake work, credentials or results. Never pay an unverified recruiter for an internship offer. Check the official employer website and privacy practices.

@@ -1,0 +1,16 @@
+THE STUDENT OS | LEARNING DIRECTORY
+Choose one main course per skill. Practice as you learn, rather than collecting certificates.
+
+Computer science foundations: Harvard CS50x — https://cs50.harvard.edu/x/
+Web: MDN Learn — https://developer.mozilla.org/en-US/docs/Learn_web_development
+Python: official tutorial (for people with some programming background) — https://docs.python.org/3/tutorial/
+Java: Dev.java — https://dev.java/learn/
+Git and GitHub: GitHub Learn — https://learn.github.com/
+SQL: SQLBolt interactive exercises — https://sqlbolt.com/
+AI/ML and data practice: Kaggle Learn — https://www.kaggle.com/learn
+Academic engineering subjects: NPTEL — https://nptel.ac.in/
+Defensive web security: OWASP Top Ten — https://owasp.org/www-project-top-ten/
+Career information and opportunities: National Career Service — https://ncs.gov.in/
+
+Suggested sequence: fundamentals -> small exercises -> one project -> tests and README -> applications.
+Use the provider's own page for current access, prerequisites and certificate charges. Learning resources may be free to access while certificates or optional services may cost money. No enrollment, job offer, or certificate is guaranteed. Never test security on systems without authorization.
