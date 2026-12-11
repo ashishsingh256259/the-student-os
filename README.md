@@ -1,4 +1,4 @@
-# The Student OS — V11 Practice Edition
+# The Student OS — V11.1 Current Learning Library
 
 **Upgrade Your Student Life.** Free student workspace for semester planning, resume building, career preparation and independent learning.
 
@@ -6,7 +6,7 @@ Live: https://the-student-os-seven.vercel.app/
 
 ## Learning Library
 - 13 subject categories and 13 visual books (159 book pages).
-- 85 active resource files indexed from the public [Google Drive library](https://drive.google.com/drive/folders/1FWQRGybOuUUQHQz4V_LdgfAIhqro3OAL), plus an earlier-editions archive.
+- 79 active resource files indexed from the public [Google Drive library](https://drive.google.com/drive/folders/1FWQRGybOuUUQHQz4V_LdgfAIhqro3OAL).
 - 60 complete, copyable AI prompts in seven categories (including hackathons).
 - Search, type and topic filters, saved resources, and legacy direct downloads.
 - Eight new V4 practice workbooks (135 pages, 127 exercises including repeated topics for revision).
