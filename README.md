@@ -1,16 +1,17 @@
-# The Student OS — V11.2 Expanded Learning Library
+# The Student OS — V12 Guided Learning Library
 
 **Upgrade Your Student Life.** Free student workspace for semester planning, resume building, career preparation and independent learning.
 
 Live: https://the-student-os-seven.vercel.app/
 
 ## Learning Library
-- 13 subject categories and 13 expanded V5 visual books.
-- 80 active resource files indexed from the public [Google Drive library](https://drive.google.com/drive/folders/1FWQRGybOuUUQHQz4V_LdgfAIhqro3OAL).
+- 13 subject categories and 13 expanded V5 visual books, plus 13 V12 visual revision companions, 4 new practical labs, and a clickable master learning guide.
+- 97 active resource files indexed from the public [Google Drive library](https://drive.google.com/drive/folders/1FWQRGybOuUUQHQz4V_LdgfAIhqro3OAL).
 - 60 complete, copyable AI prompts in seven categories (including hackathons).
 - Search, type and topic filters, saved resources, and legacy direct downloads.
 - Eight expanded V5 PDF workbooks (268 worked questions and challenges including repeated topics for revision). The original 127 online exercises remain available separately, with existing progress preserved.
 - Git & GitHub: hands-on labs and safe troubleshooting workbook.
+- Goal-based reading routes and consistent topic order: start guide, book, visual companion, practice, supporting tools.
 - Practice Studio: structured questions, revealable worked answers, 22 code/query examples, self-rated understood/revision states, and workspace backup compatibility. Temporary typed attempts are not saved.
 
 ## Local development
