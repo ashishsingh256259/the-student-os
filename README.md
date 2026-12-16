@@ -28,3 +28,8 @@ Create. Learn. Upgrade.
 - Light teal/slate visual system, responsive tool finder, quick study shortcuts and clearer topic-level resource navigation.
 - Saved resources route, revision quick filters and optional last-opened resource stored on this device separately from existing workspace data.
 - All 97 V12 resources and existing study/career tools are retained. No account, external scripts or new dependencies.
+
+## V13.1 reliability
+- Fixed CGPA course removal, invalid or excessive credit handling and reset; interview drafts now resume the matching role and question; fixed resource filtering and new/old practice workbook deep links; improved clipboard/download fallback and save warnings.
+- Workspace key unchanged. Old mock drafts migrate to the career role's first question because old versions did not store the question index.
+- Test-only browser regression suite: `python tests/smoke.py` with Playwright installed.

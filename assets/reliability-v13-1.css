@@ -1,0 +1,1 @@
+.grade-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px;margin:8px 0;align-items:center}.grade-row button{min-height:44px}@media(max-width:360px){.grade-row button{grid-column:1/-1}}
