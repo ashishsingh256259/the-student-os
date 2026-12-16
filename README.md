@@ -1,4 +1,4 @@
-# The Student OS — V12 Guided Learning Library
+# The Student OS — V13 Student-friendly workspace
 
 **Upgrade Your Student Life.** Free student workspace for semester planning, resume building, career preparation and independent learning.
 
@@ -23,3 +23,8 @@ The library, prompt and practice assets are a verified point-in-time snapshot, n
 No account or cloud sync is required. Resume, semester, applications and bookmarks are saved on the current browser. Export a private backup before switching devices or clearing storage. Password-encrypted exports do not encrypt ordinary browser storage. AI prompts must be used responsibly and outputs verified. Career guidance and resume checks are rule-based, not placement predictions.
 
 Create. Learn. Upgrade.
+
+## V13 interface
+- Light teal/slate visual system, responsive tool finder, quick study shortcuts and clearer topic-level resource navigation.
+- Saved resources route, revision quick filters and optional last-opened resource stored on this device separately from existing workspace data.
+- All 97 V12 resources and existing study/career tools are retained. No account, external scripts or new dependencies.
