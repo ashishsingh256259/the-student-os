@@ -1,7 +1,7 @@
 name: Student workspace browser checks
 on:
   push:
-    branches: [main, qa/v13-feature-audit]
+    branches: [main, qa/v13-feature-audit, feature/admin-console-v14]
   workflow_dispatch:
 permissions:
   contents: read
