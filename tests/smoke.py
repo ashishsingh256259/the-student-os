@@ -53,11 +53,11 @@ try:
         page.locator("#tasks input").first.check();has("taskProgress","1/30")
         route("build/projects","build");page.locator("#projects").get_by_role("button",name="Choose project").first.click()
         fill("proofLink","https://example.com/demo");fill("proofNotes","Implemented and tested a sample project");click("saveProof")
-        click("useProof");expect(page.locator("#apply")).to_be_visible();expect(page.locator("#rprojects")).to_contain_text("Implemented") if False else expect(page.locator("#rprojects")).to_have_value(__import__("re").compile("Implemented"))
+        click("useProof");expect(page.locator("#apply")).to_be_visible();expect(page.locator("#rprojects")).to_have_value(__import__("re").compile("Implemented"))
         fill("rname","Test Student");fill("reducation","B.Tech");fill("rskills","Python, Git");fill("rcontact","test@example.com");has("resumeName","Test Student");has("resumeCompletion","5/5")
         with page.expect_download() as d: click("resumeDownload")
         assert "resume.txt" in d.value.suggested_filename
-        route("apply/tracker","apply");fill("company","Example Corp");fill("job","Intern");fill("appDate","2027-01-15");click("appForm" ) if False else page.locator("#appForm button[type=submit],#appForm button:not([type])").first.click()
+        route("apply/tracker","apply");fill("company","Example Corp");fill("job","Intern");fill("appDate","2027-01-15");page.locator("#appForm button[type=submit],#appForm button:not([type])").first.click()
         has("appRows","Example Corp");page.locator("#appRows select").first.select_option("Interview");assert state()["apps"][0]["status"]=="Interview"
         with page.expect_download() as d: click("csv")
         assert d.value.suggested_filename.endswith(".csv")
@@ -83,8 +83,9 @@ try:
         route("data","data");fill("backupPassword","test-password-123");fill("backupConfirm","test-password-123")
         with page.expect_download(timeout=30000) as d: click("encryptBackup")
         encrypted=Path(d.value.path()).read_bytes();assert b"Test Student" not in encrypted
+        fill("backupPassword","test-password-123")
         page.locator("#encryptedFile").set_input_files({"name":"encrypted.json","mimeType":"application/json","buffer":encrypted})
-        page.wait_for_timeout(2000)
+        expect(page.locator("#toast")).to_contain_text("Encrypted backup restored",timeout=15000)
         assert state()["resume"]["rname"]=="Test Student"
         print("PASS plain and encrypted backup export/import", flush=True)
         mobile=browser.new_context(viewport={"width":360,"height":800},is_mobile=True,has_touch=True)
