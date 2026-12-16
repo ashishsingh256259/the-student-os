@@ -21,11 +21,14 @@ try:
         page.goto("http://127.0.0.1:8766/admin.html")
         expect(page.locator("#login")).to_be_visible()
         expect(page.locator("#dashboard")).to_be_hidden()
-        expect(page.get_by_text("Continue with GitHub")).to_be_visible()
+        expect(page.locator("#adminId")).to_be_visible()
+        expect(page.locator("#adminPassword")).to_be_visible()
         page.unroute("**/api/admin-content")
         page.route("**/api/admin-content",api)
-        page.route("**/api/admin-auth",lambda r:r.fulfill(json={"signedOut":True}))
-        page.reload()
+        page.route("**/api/admin-auth",lambda r:r.fulfill(json={"signedOut":True,"username":"QA-owner"}))
+        page.locator("#adminId").fill("QA-owner")
+        page.locator("#adminPassword").fill("test-only-password")
+        page.locator("#signIn").click()
         expect(page.locator("#dashboard")).to_be_visible()
         expect(page.locator("#resCount")).to_have_text("97")
         page.locator("#notice").fill("QA announcement")
@@ -42,7 +45,7 @@ try:
         page.locator("#qtitle").fill("QA practice title")
         page.locator("#questionForm button").click()
         page.locator("#publish").click()
-        expect(page.locator("#status")).to_contain_text("Published to GitHub")
+        expect(page.locator("#status")).to_contain_text("Published successfully")
         assert config["notice"]=="QA announcement"
         assert config["disabled"]==["practice"]
         assert config["resources"][0]["adminHidden"] is True

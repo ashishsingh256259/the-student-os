@@ -1,0 +1,8 @@
+{
+  "name": "the-student-os",
+  "version": "15.0.0",
+  "private": true,
+  "dependencies": {
+    "@vercel/blob": "2.9.0"
+  }
+}

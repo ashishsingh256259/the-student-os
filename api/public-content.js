@@ -1,0 +1,3 @@
+'use strict';
+const store=require('../server/admin-store.cjs'),{sanitize,empty}=require('../server/site-schema.cjs');
+module.exports=async function(req,res){res.setHeader('Content-Type','application/javascript; charset=utf-8');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Cache-Control','no-store');if(req.method!=='GET')return res.status(405).send('');try{const r=await store.read('published/site-content-v15.json');const cfg=r?sanitize(r.value):empty();return res.status(200).send('globalThis.studentPublishedContent = '+JSON.stringify(cfg).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029')+';')}catch(e){return res.status(503).send('/* Published content unavailable; use built-in library. */')}};

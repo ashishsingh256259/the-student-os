@@ -142,6 +142,24 @@
           "value": "no-cache"
         }
       ]
+    },
+    {
+      "source": "/admin-ui-v15.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/admin-ui-v15.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
     }
   ],
   "rewrites": [
