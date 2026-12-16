@@ -42,3 +42,6 @@ Admin can add, edit, archive and restore resources, prompts and practice exercis
 
 ## V17 learning progress
 Resource-level self-tracking (not started, in progress, completed), topic progress dashboard, status filters and suggested next resource. Progress uses the existing validated local workspace and backup format. Archived resources retain saved status; public counts reflect current admin content. No additional student data is transmitted.
+
+## V18 technical books
+Git, DSA, machine learning and SQL books upgraded with 16 additional worked lessons and four navigable indexes. Original 64 pages preserved. The active catalogue stays at 97 items; replacement aliases migrate bookmarks and learning progress. Other nine main books remain unchanged.
