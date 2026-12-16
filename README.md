@@ -36,3 +36,6 @@ Create. Learn. Upgrade.
 
 ## V15 admin account
 Separate `/admin` username/password login. Production credentials are stored as a salted scrypt hash in server-only environment settings, and password changes are stored in the project-linked private Blob store. Signed short-lived HttpOnly Secure cookies, same-origin write guards, persistent login-attempt limits, and password-rotation invalidation protect admin access. The public catalogue reads sanitized content from a public read-only endpoint; private Blob data is never sent to students. No GitHub OAuth or PAT is needed. Student data stays on-device. Use the Account security section to rotate the password.
+
+## V16 content studio
+Admin can add, edit, archive and restore resources, prompts and practice exercises. Archives are reversible and preserve stable IDs and student progress. Change admin ID or password in Account security using the current password. Draft review precedes publication. Actual Google Drive files are not deleted. Public content updates on online reload.
