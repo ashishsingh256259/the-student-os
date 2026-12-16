@@ -1,0 +1,67 @@
+import json,subprocess,sys,time
+from playwright.sync_api import sync_playwright,expect
+server=subprocess.Popen([sys.executable,"-m","http.server","8766","--bind","127.0.0.1"],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+time.sleep(1)
+try:
+    with sync_playwright() as p:
+        browser=p.chromium.launch()
+        page=browser.new_page()
+        errors=[]
+        page.on("pageerror",lambda e:errors.append(str(e)))
+        page.on("dialog",lambda d:d.accept())
+        config={"version":1,"notice":"","disabled":[],"resources":[],"prompts":[],"practice":[]}
+        def api(route):
+            if route.request.method=="POST":
+                data=route.request.post_data_json
+                assert data["sha"]=="test-sha"
+                config.update(data["content"])
+                route.fulfill(json={"username":"ashishsingh256259","sha":"new-sha","content":config,"commit":"abcdef1234"})
+            else: route.fulfill(json={"username":"ashishsingh256259","sha":"test-sha","content":config})
+        page.route("**/api/admin-content",lambda r:r.fulfill(status=401,json={"error":"Sign in with GitHub"}))
+        page.goto("http://127.0.0.1:8766/admin.html")
+        expect(page.locator("#login")).to_be_visible()
+        expect(page.locator("#dashboard")).to_be_hidden()
+        expect(page.get_by_text("Continue with GitHub")).to_be_visible()
+        page.unroute("**/api/admin-content")
+        page.route("**/api/admin-content",api)
+        page.route("**/api/admin-auth",lambda r:r.fulfill(json={"signedOut":True}))
+        page.reload()
+        expect(page.locator("#dashboard")).to_be_visible()
+        expect(page.locator("#resCount")).to_have_text("97")
+        page.locator("#notice").fill("QA announcement")
+        page.locator("#modules input").nth(5).uncheck()
+        page.locator('[data-tab="resources"]').click()
+        page.locator("#resourceList button").first.click()
+        page.locator("#rhidden").check()
+        page.locator("#resourceForm button[type=submit]").click()
+        expect(page.locator("#resCount")).to_have_text("96")
+        page.locator('[data-tab="prompts"]').click()
+        page.locator("#ptitle").fill("QA prompt title")
+        page.locator("#promptForm button").click()
+        page.locator('[data-tab="practice"]').click()
+        page.locator("#qtitle").fill("QA practice title")
+        page.locator("#questionForm button").click()
+        page.locator("#publish").click()
+        expect(page.locator("#status")).to_contain_text("Published to GitHub")
+        assert config["notice"]=="QA announcement"
+        assert config["disabled"]==["practice"]
+        assert config["resources"][0]["adminHidden"] is True
+        assert config["prompts"][0]["title"]=="QA prompt title"
+        assert config["practice"][0]["title"]=="QA practice title"
+        assert page.evaluate("localStorage.length===0 && sessionStorage.length===0")
+        page.locator("#logout").click()
+        expect(page.locator("#login")).to_be_visible()
+        public=browser.new_page()
+        public.on("pageerror",lambda e:errors.append(str(e)))
+        public.route("**/site-content.js",lambda r:r.fulfill(content_type="application/javascript",body="const studentSiteContent = "+json.dumps(config)+";"))
+        public.goto("http://127.0.0.1:8766/")
+        expect(public.locator("#siteNotice")).to_have_text("QA announcement")
+        assert public.evaluate("publicResourceCount()")==96
+        assert public.evaluate("detailedPrompts[0].title")=="QA prompt title"
+        assert public.evaluate("practiceQuestions[0].title")=="QA practice title"
+        public.goto("http://127.0.0.1:8766/#resources/practice")
+        expect(public.locator("#home")).to_be_visible()
+        assert not errors,errors
+        print("PASS mocked admin UI and public content integration",flush=True)
+        browser.close()
+finally: server.terminate()

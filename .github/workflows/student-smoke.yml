@@ -17,5 +17,9 @@ jobs:
         run: |
           python -m pip install playwright==1.51.0
           python -m playwright install --with-deps chromium
+      - name: Test admin security and publication
+        run: node --test tests/admin.test.cjs
       - name: Test student workflows
         run: python tests/smoke.py
+      - name: Test admin interface
+        run: python tests/admin_ui.py
