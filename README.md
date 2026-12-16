@@ -39,3 +39,6 @@ Separate `/admin` username/password login. Production credentials are stored as 
 
 ## V16 content studio
 Admin can add, edit, archive and restore resources, prompts and practice exercises. Archives are reversible and preserve stable IDs and student progress. Change admin ID or password in Account security using the current password. Draft review precedes publication. Actual Google Drive files are not deleted. Public content updates on online reload.
+
+## V17 learning progress
+Resource-level self-tracking (not started, in progress, completed), topic progress dashboard, status filters and suggested next resource. Progress uses the existing validated local workspace and backup format. Archived resources retain saved status; public counts reflect current admin content. No additional student data is transmitted.
