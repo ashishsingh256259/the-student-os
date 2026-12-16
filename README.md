@@ -33,3 +33,6 @@ Create. Learn. Upgrade.
 - Fixed CGPA course removal, invalid or excessive credit handling and reset; interview drafts now resume the matching role and question; fixed resource filtering and new/old practice workbook deep links; improved clipboard/download fallback and save warnings.
 - Workspace key unchanged. Old mock drafts migrate to the career role's first question because old versions did not store the question index.
 - Test-only browser regression suite: `python tests/smoke.py` with Playwright installed.
+
+## V14 owner admin
+Open `/admin` separately. Sign in as `ashishsingh256259` with a fine-grained GitHub token restricted to this repository, Contents read/write. The server verifies GitHub identity and repository write permission on every request. Tokens are never persisted in the client. Publish writes only `site-content.js` with optimistic SHA locking and triggers deployment. Changes to the underlying Drive files and their access permissions are separate. No student personal data is transmitted to admin. No public admin navigation.
